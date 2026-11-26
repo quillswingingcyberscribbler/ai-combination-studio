@@ -1,0 +1,83 @@
+name: Propose a combination
+description: Describe a capability, the coupling that could create it, and how to test the idea.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        An untested hypothesis is welcome when it is clearly labeled. The useful question is what the combination could add, through which mechanism, and against which simpler alternative.
+  - type: input
+    id: idea_title
+    attributes:
+      label: Idea title
+      description: Name the capability or result in plain language.
+    validations:
+      required: true
+  - type: textarea
+    id: roles
+    attributes:
+      label: Participating model roles
+      description: Give family IDs if known, named implementations if relevant, and each component's job. Same-family combinations are allowed.
+    validations:
+      required: true
+  - type: textarea
+    id: capability
+    attributes:
+      label: Added capability
+      description: What could the combination do beyond the isolated components? For whom and under what conditions?
+    validations:
+      required: true
+  - type: textarea
+    id: coupling
+    attributes:
+      label: Coupling mechanism
+      description: Explain what passes between the components and why that connection creates the proposed benefit. Include required training, adapters or representations.
+    validations:
+      required: true
+  - type: dropdown
+    id: phase
+    attributes:
+      label: When does the coupling act?
+      options:
+        - Inference
+        - Training
+        - Both
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence_status
+    attributes:
+      label: Proposed evidence status
+      description: Demonstrated requires a named precedent for the core mechanism. An extension adapts a precedent. A hypothesis remains unestablished.
+      options:
+        - Hypothesis
+        - Extension
+        - Demonstrated
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sources and claim boundaries
+      description: Link primary sources when available. State exactly what each source supports and what remains proposed. For a hypothesis without direct evidence, say so.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Simpler alternatives
+      description: Which single model, ordinary pipeline or integrated design should this combination beat? When would combining add unnecessary complexity?
+    validations:
+      required: true
+  - type: textarea
+    id: experiment
+    attributes:
+      label: Smallest useful experiment
+      description: Include a baseline, an ablation of the coupling, an observable success criterion and relevant evaluation conditions. Clearly separate proposed tests from completed tests.
+    validations:
+      required: true
+  - type: textarea
+    id: ratings
+    attributes:
+      label: Potential and feasibility rationale
+      description: Optional. If proposing 0–3 ratings, explain each separately. Potential is not evidence strength, and feasibility is not production readiness.

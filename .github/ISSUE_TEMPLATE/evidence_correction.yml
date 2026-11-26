@@ -1,0 +1,49 @@
+name: Correct evidence or interpretation
+description: Challenge a claim, source mapping, evidence label or rating rationale.
+title: "[Evidence] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Corrections that narrow a claim are valuable. Please distinguish an error in the reference from a limitation of a particular implementation or use case.
+  - type: input
+    id: record
+    attributes:
+      label: Record and version
+      description: Give the idea, stack or source ID and the workbook version.
+      placeholder: "For example: N02 / R002, v2.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim being challenged
+      description: Identify the wording, evidence label or rating rationale precisely.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed correction
+      description: Explain the distinction or replacement wording that would make the record more accurate.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Supporting evidence
+      description: Link primary sources and point to the relevant section, figure or result. Explain what the evidence establishes and what it does not establish.
+    validations:
+      required: true
+  - type: textarea
+    id: effect
+    attributes:
+      label: Effect on the idea
+      description: Does this change the mechanism, evidence status, potential, feasibility, evaluation design or only the wording?
+    validations:
+      required: true
+  - type: textarea
+    id: counterexample
+    attributes:
+      label: Counterexample or reproducible check
+      description: Include a negative result, test or implementation detail if it helps resolve the issue.

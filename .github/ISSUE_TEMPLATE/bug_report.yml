@@ -1,0 +1,55 @@
+name: Workbook or tooling problem
+description: Report a broken formula, control, link, export or validation behavior.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please identify the affected sheet, record or command. Remove private information from example files and screenshots before sharing them.
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: "For example: v2.0.0"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Affected location
+      description: Sheet and cell, stable record ID, documentation path or script command.
+      placeholder: "For example: Discover B6, idea N02, or scripts/export_workbook.py"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include selected filters or input values that matter.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include the error message or a screenshot if useful.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Application and environment
+      description: Spreadsheet application and version, or Python version, plus operating system.
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: A minimal example or proposed fix, if available.
