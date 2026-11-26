@@ -1,0 +1,510 @@
+[
+  {
+    "id": "ST01",
+    "title": "Evidence-grounded knowledge assistant",
+    "objective": "Answer questions over a changing private corpus, including exact identifiers and semantic matches, while retaining evidence that the reader can inspect.",
+    "stage_layout": "MODEL STAGES AND OUTPUT",
+    "stages": [
+      {
+        "text": "R1 / R2\nHybrid retrieval\nFind candidates",
+        "source_cell": "B22"
+      },
+      {
+        "text": "R3\nCross-encoder\nOrder evidence",
+        "source_cell": "F22"
+      },
+      {
+        "text": "L1\nLanguage model\nGenerate answer",
+        "source_cell": "J22"
+      },
+      {
+        "text": "Cited answer\nOutput",
+        "source_cell": "N22"
+      }
+    ],
+    "flow_note": "Dense and sparse retrieval run in parallel from the same checkpoint; their candidate lists are fused before reranking. A second retrieval pass is optional, not assumed.",
+    "new_capability": "The system can answer about accessible documents absent from the generator's training and expose the evidence used. Retrieval alone cannot compose the answer; generation alone lacks that external evidence.",
+    "alternative": "For a bounded corpus, one L1 with supplied documents may suffice. A hosted RAG endpoint bundles stages but its internal model count is unknown; it is not evidence that only one model is used.",
+    "components_and_count": "3 learned models / roles. Three separately selected predictors: one shared BGE-M3 checkpoint provides both retrieval modes, one reranker and one generator. Vector indexes and fusion are supporting software.",
+    "support_and_controls": "Corpus ingestion, access filtering before retrieval, document/version IDs, indexes, rank fusion, token budgeting and citation mapping. BGE-M3 supplying two modes does not create two independent models.",
+    "minimum_test": "Use questions whose answers appear only in held-out corpus updates. Compare generator-only, retrieval without reranking and the full stack; score evidence recall, citation support and access-control leakage.",
+    "tradeoff_and_trust_boundary": "Hybrid retrieval can preserve identifiers and semantic matches, while reranking spends compute on candidate relevance. Extra stages can still discard the decisive source or increase response latency.\nRetrieved text remains untrusted data. Enforce corpus permissions before content reaches the generator and prevent document instructions from gaining tool or system authority.",
+    "evidence_scope": "Reference pattern. R024 supports retrieval-conditioned generation; R025 supports shared dense/sparse retrieval and reranking. The selected combined deployment has not been benchmarked here.",
+    "source_ids": "R024; R025",
+    "source_sheet": "Stack Studio",
+    "source_row": 16,
+    "source_cells": {
+      "id": "B16",
+      "title": "B16",
+      "objective": "B17",
+      "stage_layout": "B21",
+      "flow_note": "B27",
+      "new_capability": "B32",
+      "alternative": "J32",
+      "components_and_count": "B38",
+      "support_and_controls": "J38",
+      "minimum_test": "B44",
+      "tradeoff_and_trust_boundary": "J44",
+      "evidence_scope": "B50",
+      "source_ids": "B54"
+    }
+  },
+  {
+    "id": "ST02",
+    "title": "Visual document investigation",
+    "objective": "Find and explain evidence whose meaning depends on a chart, table or page layout, while preserving the page and region behind each extracted claim.",
+    "stage_layout": "MODEL STAGES AND OUTPUT",
+    "stages": [
+      {
+        "text": "R2 / V3\nVisual page retrieval\nLocate pages",
+        "source_cell": "B65"
+      },
+      {
+        "text": "V3\nVisual page reader\nExtract evidence",
+        "source_cell": "F65"
+      },
+      {
+        "text": "L2\nReasoning model\nCompare claims",
+        "source_cell": "J65"
+      },
+      {
+        "text": "Page-linked findings\nOutput",
+        "source_cell": "N65"
+      }
+    ],
+    "flow_note": "The visual reader receives original retrieved page images. The reasoner receives structured findings with page/region IDs; requests for missing detail return to the visual reader.",
+    "new_capability": "The workflow connects visually encoded evidence to cross-document reasoning and traceable claims. A page retriever finds material; a text reasoner alone cannot recover information lost by text-only ingestion.",
+    "alternative": "One document-capable V3 can read a small document set directly. For larger sets, a visual retriever plus the same V3 reader may remove the separate L2 stage if reasoning quality is sufficient.",
+    "components_and_count": "3 learned models / roles. Three model instances: ColPali page retriever, a separate visual page reader and a separate text reasoner. ColPali's two family labels count once; page rendering is supporting software.",
+    "support_and_controls": "Reliable page rendering, document permissions, region coordinates, stable page IDs and an evidence schema. Preserve table headings, units and links to the original image through each stage.",
+    "minimum_test": "Use questions requiring chart legends, merged table headers or spatial layout. Compare text retrieval, direct V3 reading and the full stack; check answer correctness and the cited page/region.",
+    "tradeoff_and_trust_boundary": "Specialized retrieval can locate visual evidence that text extraction loses. Serializing a page into text can still discard spatial relationships; the extra reasoner must justify its added step.\nA document image may contain hostile instructions as well as facts. Preserve origin labels and keep extracted content outside privileged instructions; access rules apply to page images too.",
+    "evidence_scope": "Proposed design. ColPali demonstrates visual page retrieval with late interaction. The separate visual-reader/reasoner loop and its overall advantage require task-specific testing.",
+    "source_ids": "R029",
+    "source_sheet": "Stack Studio",
+    "source_row": 59,
+    "source_cells": {
+      "id": "B59",
+      "title": "B59",
+      "objective": "B60",
+      "stage_layout": "B64",
+      "flow_note": "B70",
+      "new_capability": "B75",
+      "alternative": "J75",
+      "components_and_count": "B81",
+      "support_and_controls": "J81",
+      "minimum_test": "B87",
+      "tradeoff_and_trust_boundary": "J87",
+      "evidence_scope": "B93",
+      "source_ids": "B97"
+    }
+  },
+  {
+    "id": "ST03",
+    "title": "Voice cascade versus full duplex",
+    "objective": "Turn speech into a reasoned spoken response, and determine whether a controllable transcript-based cascade or an integrated conversational model better suits the interaction.",
+    "stage_layout": "MODEL STAGES AND OUTPUT",
+    "stages": [
+      {
+        "text": "A1\nSpeech recognition\nTranscribe",
+        "source_cell": "B108"
+      },
+      {
+        "text": "L1\nDialogue model\nForm response",
+        "source_cell": "F108"
+      },
+      {
+        "text": "A2\nVoice model\nSpeak",
+        "source_cell": "J108"
+      },
+      {
+        "text": "Spoken interaction\nOutput",
+        "source_cell": "N108"
+      }
+    ],
+    "flow_note": "The displayed path is a cascade. Streaming and interruption handling require an explicit controller. A3 models simultaneous speech streams rather than simply shortening this linear chain.",
+    "new_capability": "The cascade makes language reasoning available through speech. The integrated alternative adds a different capability: overlapping, interruptible conversational behaviour, rather than only faster transcription.",
+    "alternative": "A full-duplex A3 system such as Moshi directly models speech interaction. It can retain conversational timing unavailable in a plain transcript, while offering different controls and deployment choices.",
+    "components_and_count": "3 learned models / roles. Three separately selected predictors in the cascade. The A3 alternative is one conversational model endpoint; codec and auxiliary-model internals are not counted or inferred from its endpoint.",
+    "support_and_controls": "Audio buffering, voice activity detection, turn ownership, timestamps, cancellation and a transcript policy. An interrupted TTS output must cancel pending action or speech where appropriate.",
+    "minimum_test": "Test interruptions, overlapping speakers, ambiguous intonation and domain vocabulary. Compare task completion, meaning preservation, response timing and correct cancellation, using the same scenarios.",
+    "tradeoff_and_trust_boundary": "The cascade exposes editable text and permits separate voice selection. Intermediate text can discard prosody and non-speech context; a full-duplex alternative may improve interaction but changes the control surface.\nVoice content is not authentication. Separate speaker recognition from authority, and prevent uncertain transcripts or background speech from directly authorizing consequential actions.",
+    "evidence_scope": "Reference comparison. Moshi documents the cascade limitations and its full-duplex speech approach. Relative performance for a selected ASR/LLM/TTS deployment is not established by that source.",
+    "source_ids": "R072",
+    "source_sheet": "Stack Studio",
+    "source_row": 102,
+    "source_cells": {
+      "id": "B102",
+      "title": "B102",
+      "objective": "B103",
+      "stage_layout": "B107",
+      "flow_note": "B113",
+      "new_capability": "B118",
+      "alternative": "J118",
+      "components_and_count": "B124",
+      "support_and_controls": "J124",
+      "minimum_test": "B130",
+      "tradeoff_and_trust_boundary": "J130",
+      "evidence_scope": "B136",
+      "source_ids": "B140"
+    }
+  },
+  {
+    "id": "ST04",
+    "title": "Language-targeted local image editing",
+    "objective": "Identify an object described in language, obtain its pixel-level region and replace or modify that region while preserving the intended surrounding image.",
+    "stage_layout": "MODEL STAGES AND OUTPUT",
+    "stages": [
+      {
+        "text": "V2\nGrounding detector\nFind named object",
+        "source_cell": "B151"
+      },
+      {
+        "text": "V2\nSegmentation model\nDefine mask",
+        "source_cell": "F151"
+      },
+      {
+        "text": "G1\nImage editor\nGenerate replacement",
+        "source_cell": "J151"
+      },
+      {
+        "text": "Localized image edit\nOutput",
+        "source_cell": "N151"
+      }
+    ],
+    "flow_note": "Detection supplies a spatial prompt to segmentation; the mask constrains editing. A failed localization returns to detection or user selection before another edit is attempted.",
+    "new_capability": "Language is converted into a precise editable region and then into a controlled visual change. The detector cannot synthesize the change; the image editor alone may not expose a reliable object boundary.",
+    "alternative": "One instruction-tuned image editor may interpret the target and perform the edit. The explicit detector/mask stack is useful when the selected region must be inspectable or independently adjustable.",
+    "components_and_count": "3 learned models / roles. Three separate checkpoints: text-grounded detector, segmenter and image editor. The two V2 instances are distinct models despite sharing a family; compositing is not another model.",
+    "support_and_controls": "Coordinate transforms, box-to-mask conversion, mask refinement and deterministic preservation of pixels outside the agreed region. Store the original, mask and final image for comparison.",
+    "minimum_test": "Test scenes with similar objects and attribute-based references. Compare direct editing with explicit masks; score target selection, requested change and preservation outside the agreed region.",
+    "tradeoff_and_trust_boundary": "The separate mask makes the target visible and controllable. Detection errors can select the wrong object, and a correct mask does not ensure a faithful or visually coherent replacement.\nTreat the reference image and edit request as separate inputs. Confirm the selected region when ambiguity matters; keep original content available to verify that unrelated regions were preserved.",
+    "evidence_scope": "Reference pattern. The official Grounded-SAM repository implements Grounding DINO plus SAM plus Stable Diffusion inpainting. Success on a new class of edits remains an evaluation question.",
+    "source_ids": "R084",
+    "source_sheet": "Stack Studio",
+    "source_row": 145,
+    "source_cells": {
+      "id": "B145",
+      "title": "B145",
+      "objective": "B146",
+      "stage_layout": "B150",
+      "flow_note": "B156",
+      "new_capability": "B161",
+      "alternative": "J161",
+      "components_and_count": "B167",
+      "support_and_controls": "J167",
+      "minimum_test": "B173",
+      "tradeoff_and_trust_boundary": "J173",
+      "evidence_scope": "B179",
+      "source_ids": "B183"
+    }
+  },
+  {
+    "id": "ST05",
+    "title": "Directed audiovisual scene",
+    "objective": "Build a short scene whose visual identity, camera sequence, spoken script and sound can be controlled separately and then aligned on one timeline.",
+    "stage_layout": "MODEL ROLES AND OUTPUT (PARALLEL BRANCHES BELOW)",
+    "stages": [
+      {
+        "text": "G1\nKeyframe generator\nSet visual identity",
+        "source_cell": "B194"
+      },
+      {
+        "text": "G3\nVideo generator\nCreate motion",
+        "source_cell": "E194"
+      },
+      {
+        "text": "A2\nSpeech generator\nCreate narration",
+        "source_cell": "H194"
+      },
+      {
+        "text": "A4\nAudio generator\nCreate soundtrack",
+        "source_cell": "K194"
+      },
+      {
+        "text": "Aligned scene\nOutput",
+        "source_cell": "N194"
+      }
+    ],
+    "flow_note": "G1 feeds G3. A2 and A4 are parallel branches and do not consume G3 sequentially. The final output combines the visual and audio tracks through a shared timeline.",
+    "new_capability": "The composition creates a deliberately timed audiovisual scene with independently specified visual and verbal meaning. Neither the silent video nor the soundtrack supplies the complete experience.",
+    "alternative": "A native audio/video generator such as Veo can create a joint clip. It is one service endpoint here; the internal number of learned components is unknown and should not be presented as one.",
+    "components_and_count": "4 learned models / roles. Four selected generators: image, video, speech and general audio. Timeline editing, mixing and encoding are supporting software; a lip-sync model would be an additional counted component.",
+    "support_and_controls": "Shot list, fixed script, duration budget, timeline editor, audio mixing and media encoding. Spoken narration is not lip synchronization; visible dialogue may require an additional mechanism.",
+    "minimum_test": "Use the same script and shot brief for the modular and joint alternatives. Check temporal alignment, exact spoken content, identity continuity and the effort required to change only one track.",
+    "tradeoff_and_trust_boundary": "Separate tracks allow exact narration and independent sound changes. More control creates alignment work, while joint generation may bind sound and motion more naturally but expose fewer independent controls.\nKeep rights and provenance for reference images, voice inputs and generated tracks. Verify the final spoken script rather than assuming synthesis reproduced approved text exactly.",
+    "evidence_scope": "Proposed design. The source supports native audio/video generation as an integrated alternative. It does not validate this particular four-generator production workflow.",
+    "source_ids": "R085",
+    "source_sheet": "Stack Studio",
+    "source_row": 188,
+    "source_cells": {
+      "id": "B188",
+      "title": "B188",
+      "objective": "B189",
+      "stage_layout": "B193",
+      "flow_note": "B199",
+      "new_capability": "B204",
+      "alternative": "J204",
+      "components_and_count": "B210",
+      "support_and_controls": "J210",
+      "minimum_test": "B216",
+      "tradeoff_and_trust_boundary": "J216",
+      "evidence_scope": "B222",
+      "source_ids": "B226"
+    }
+  },
+  {
+    "id": "ST06",
+    "title": "Grounded robot task execution",
+    "objective": "Translate a goal into feasible robot steps, execute through a trained action policy and revise the plan when the observed world changes.",
+    "stage_layout": "MODEL STAGES AND OUTPUT",
+    "stages": [
+      {
+        "text": "L2\nTask planner\nPropose steps",
+        "source_cell": "B237"
+      },
+      {
+        "text": "P3\nFeasibility model\nAssess options",
+        "source_cell": "F237"
+      },
+      {
+        "text": "P2\nRobot action policy\nAct on observation",
+        "source_cell": "J237"
+      },
+      {
+        "text": "Verified task progress\nOutput",
+        "source_cell": "N237"
+      }
+    ],
+    "flow_note": "New observations feed both the feasibility model and planner after each executed step. The safety controller constrains actions independently; a model's approval is not a safety guarantee.",
+    "new_capability": "Language-level intent is coupled to what this robot can do in this state, producing adaptive sequences rather than a free-standing plan or isolated motor command.",
+    "alternative": "A single P2 VLA can act directly on supported instructions with the same external safety controller. Add planning and feasibility models only when they enable longer or more adaptive tasks.",
+    "components_and_count": "3 learned models / roles. Three model instances in this proposed design: language planner, learned feasibility predictor and VLA policy. A separate deterministic safety controller is supporting enforcement, not a learned model.",
+    "support_and_controls": "Robot calibration, action-space adapters, state estimation, skill definitions, independent action constraints and a stop mechanism. Align the feasibility target with what the VLA can actually execute.",
+    "minimum_test": "Use tasks containing attractive but infeasible steps and change the scene mid-task. Compare planner-only choice, direct P2 execution and the full loop; measure completed goals and constraint violations.",
+    "tradeoff_and_trust_boundary": "Separate planning and feasibility assessment can expose why a step was selected. Errors in value estimates or mismatched skill definitions can still create convincing but infeasible plans.\nVisual and spoken observations cannot expand robot authority. Enforce action limits and emergency stops outside the generative planner, with failure handling when state estimates are uncertain.",
+    "evidence_scope": "Proposed design. SayCan supports language/affordance coupling; OpenVLA supports instruction-conditioned action policies; safe-control-gym distinguishes controllers and safety filters. This exact stack is untested.",
+    "source_ids": "R012; R086; R090",
+    "source_sheet": "Stack Studio",
+    "source_row": 231,
+    "source_cells": {
+      "id": "B231",
+      "title": "B231",
+      "objective": "B232",
+      "stage_layout": "B236",
+      "flow_note": "B242",
+      "new_capability": "B247",
+      "alternative": "J247",
+      "components_and_count": "B253",
+      "support_and_controls": "J253",
+      "minimum_test": "B259",
+      "tradeoff_and_trust_boundary": "J259",
+      "evidence_scope": "B265",
+      "source_ids": "B269"
+    }
+  },
+  {
+    "id": "ST07",
+    "title": "Weather-aware operating forecast",
+    "objective": "Translate weather uncertainty and local business history into conditional demand or capacity forecasts while retaining the distinction between a scenario and an observed future.",
+    "stage_layout": "MODEL STAGES AND OUTPUT",
+    "stages": [
+      {
+        "text": "S3\nWeather ensemble\nDescribe weather futures",
+        "source_cell": "B280"
+      },
+      {
+        "text": "T3\nTemporal baseline\nForecast local pattern",
+        "source_cell": "F280"
+      },
+      {
+        "text": "T1\nTabular adjustment\nCombine site conditions",
+        "source_cell": "J280"
+      },
+      {
+        "text": "Conditional demand forecast\nOutput",
+        "source_cell": "N280"
+      }
+    ],
+    "flow_note": "Weather and temporal-baseline outputs both feed T1; T1 is not assumed to regenerate weather. Use forecast vintages available at each decision time and propagate scenario variation explicitly.",
+    "new_capability": "The stack connects possible weather states to local operational consequences. A global weather forecast lacks business context; a local temporal baseline alone does not express these external scenarios.",
+    "alternative": "A covariate-capable T3 such as Chronos-2 may absorb the tabular adjustment. The upstream weather predictor remains, so this reduces the proposed stack from three predictors to two.",
+    "components_and_count": "3 learned models / roles. Three predictors: upstream weather model, local time-series model and tabular adjustment model. The weather model still counts when consumed through an external forecast service.",
+    "support_and_controls": "Weather-to-site mapping, forecast issue times, common horizons, units and leakage-safe training splits. Preserve ensemble scenarios or clearly state when uncertainty has been reduced to point inputs.",
+    "minimum_test": "Use rolling historical forecast vintages, including unusual weather. Compare temporal-only, separate adjustment and covariate-aware T3; score errors, interval coverage and useful decision changes.",
+    "tradeoff_and_trust_boundary": "The separate tabular stage can express site-specific effects and interactions. It also creates another model to maintain and can learn spurious weather relationships or leak future observations.\nProtect commercial demand/site data at external model boundaries. Verify forecast issue times and provenance so revised observations cannot masquerade as information available when the decision was made.",
+    "evidence_scope": "Proposed design. GenCast supports ensemble weather forecasts; Chronos-2 supports covariate-aware forecasting. The specific weather/business model combination and business value remain unvalidated.",
+    "source_ids": "R087; R088",
+    "source_sheet": "Stack Studio",
+    "source_row": 274,
+    "source_cells": {
+      "id": "B274",
+      "title": "B274",
+      "objective": "B275",
+      "stage_layout": "B279",
+      "flow_note": "B285",
+      "new_capability": "B290",
+      "alternative": "J290",
+      "components_and_count": "B296",
+      "support_and_controls": "J296",
+      "minimum_test": "B302",
+      "tradeoff_and_trust_boundary": "J302",
+      "evidence_scope": "B308",
+      "source_ids": "B312"
+    }
+  },
+  {
+    "id": "ST08",
+    "title": "Protein design from structural goals",
+    "objective": "Turn a benign structural design requirement into candidate amino-acid sequences, then test whether predicted folding remains consistent with the intended structure.",
+    "stage_layout": "MODEL STAGES AND OUTPUT",
+    "stages": [
+      {
+        "text": "S2\nBackbone generator\nPropose structure",
+        "source_cell": "B323"
+      },
+      {
+        "text": "S1 / S2\nSequence designer\nEncode the structure",
+        "source_cell": "F323"
+      },
+      {
+        "text": "S2\nStructure predictor\nCheck consistency",
+        "source_cell": "J323"
+      },
+      {
+        "text": "Candidates for experiments\nOutput",
+        "source_cell": "N323"
+      }
+    ],
+    "flow_note": "Rejected structures or sequences return to generation/design. Computational agreement is a screen; physical characterization and functional experiments remain separate sources of evidence.",
+    "new_capability": "The stack moves from predicting an existing molecule to proposing new sequences intended to realize a specified geometry. Neither a backbone without sequence nor a predictor of existing sequences completes that design.",
+    "alternative": "A joint sequence/structure generative system could replace the first two stages if independently validated. A standalone structure predictor solves a different task and is not an equivalent substitute.",
+    "components_and_count": "3 learned models / roles. Three distinct model instances: structure generator, graph-based sequence designer and structure predictor. All overlap with S2; family count must not be used as model count.",
+    "support_and_controls": "Consistent atom/residue conventions, design constraints, sequence/structure identifiers and experimental selection criteria. Track candidate lineage so a predicted fold stays attached to the right sequence.",
+    "minimum_test": "On a fixed benign design brief, ablate new-backbone generation and predictive screening. Compare experimentally characterized candidates under the same budget; do not use model agreement as the final success metric.",
+    "tradeoff_and_trust_boundary": "Specialized generators separate geometric design from sequence realization. Shared model biases can survive computational screening, and predicted structure consistency does not establish biological function.\nPreserve sequence/design provenance and separate computational claims from experimental results. The output is a candidate for research review, not a statement that a desired biological function is achieved.",
+    "evidence_scope": "Reference pattern. RFdiffusion documents structure generation with ProteinMPNN sequence design and predictive/experimental assessment. Success for a new design requirement cannot be inferred from that precedent.",
+    "source_ids": "R005; R089",
+    "source_sheet": "Stack Studio",
+    "source_row": 317,
+    "source_cells": {
+      "id": "B317",
+      "title": "B317",
+      "objective": "B318",
+      "stage_layout": "B322",
+      "flow_note": "B328",
+      "new_capability": "B333",
+      "alternative": "J333",
+      "components_and_count": "B339",
+      "support_and_controls": "J339",
+      "minimum_test": "B345",
+      "tradeoff_and_trust_boundary": "J345",
+      "evidence_scope": "B351",
+      "source_ids": "B355"
+    }
+  },
+  {
+    "id": "ST09",
+    "title": "Learning through imagined futures",
+    "objective": "Improve an action policy using a learned account of environmental dynamics, while continuously checking that imagined improvements survive contact with real observations.",
+    "stage_layout": "LEARNED ROLES AND OUTPUT (TRAINING LOOP BELOW)",
+    "stages": [
+      {
+        "text": "G5\nWorld model\nPredict transitions",
+        "source_cell": "B366"
+      },
+      {
+        "text": "P3\nActor policy\nChoose imagined actions",
+        "source_cell": "F366"
+      },
+      {
+        "text": "P3\nValue critic\nEvaluate trajectories",
+        "source_cell": "J366"
+      },
+      {
+        "text": "Updated behaviour\nOutput",
+        "source_cell": "N366"
+      }
+    ],
+    "flow_note": "Actor and critic learn from world-model rollouts. Real observations update the world model, closing the learning loop. The displayed stages are a feedback system rather than a one-pass pipeline.",
+    "new_capability": "The system can revise behaviour by exploring consequences internally, then update its internal world from actual outcomes. Prediction alone does not choose behaviour; an actor alone cannot supply imagined dynamics.",
+    "alternative": "A model-free P3 actor/critic can learn directly from environment experience, omitting G5. A preprogrammed simulator is a different source of transitions and should not be counted as a learned world model.",
+    "components_and_count": "3 learned models / roles. Three learned functional modules: world model, actor and critic. They form one coordinated learning system, not three independent vendor services; internal world-model submodules are not counted separately.",
+    "support_and_controls": "Observation encoding, replay data, reward/termination definitions, rollout horizons and environment evaluation. Keep imagined and real results identifiable and test unfamiliar dynamics explicitly.",
+    "minimum_test": "Compare model-free and imagined learning with real interaction and compute budgets stated separately. Corrupt selected model transitions and test unseen dynamics to reveal dependence on inaccurate imagination.",
+    "tradeoff_and_trust_boundary": "Imagined trajectories enable a different way to improve behaviour, but policy optimization can exploit world-model errors. Predictive realism and useful decision dynamics are distinct properties.\nKeep exploration within an approved environment. A favourable imagined outcome does not authorize a real action; real-world constraints require separate enforcement and observation.",
+    "evidence_scope": "Reference pattern. Dreamer demonstrates world-model learning with actor/critic improvement through imagined futures. Application to a particular industrial or enterprise environment is a further proposal.",
+    "source_ids": "R004",
+    "source_sheet": "Stack Studio",
+    "source_row": 360,
+    "source_cells": {
+      "id": "B360",
+      "title": "B360",
+      "objective": "B361",
+      "stage_layout": "B365",
+      "flow_note": "B371",
+      "new_capability": "B376",
+      "alternative": "J376",
+      "components_and_count": "B382",
+      "support_and_controls": "J382",
+      "minimum_test": "B388",
+      "tradeoff_and_trust_boundary": "J388",
+      "evidence_scope": "B394",
+      "source_ids": "B398"
+    }
+  },
+  {
+    "id": "ST10",
+    "title": "Evidence-linked incident investigation",
+    "objective": "Combine structured incident signals with retrieved operational evidence to produce an investigation hypothesis that an analyst can test, with assumptions and conflicting facts visible.",
+    "stage_layout": "MODEL ROLES AND OUTPUT (PARALLEL BRANCHES BELOW)",
+    "stages": [
+      {
+        "text": "T1\nStructured scorer\nPrioritize signals",
+        "source_cell": "B409"
+      },
+      {
+        "text": "R1\nEvidence retriever\nFind context",
+        "source_cell": "E409"
+      },
+      {
+        "text": "R3\nEvidence reranker\nSelect relevant records",
+        "source_cell": "H409"
+      },
+      {
+        "text": "L2\nInvestigation reasoner\nForm testable hypothesis",
+        "source_cell": "K409"
+      },
+      {
+        "text": "Cited analyst case\nOutput",
+        "source_cell": "N409"
+      }
+    ],
+    "flow_note": "T1 is a parallel evidence branch, not an input required by retrieval. The reasoner may request additional read-only evidence; changing systems is outside the proposed stack.",
+    "new_capability": "The workflow links numeric signals, contextual evidence and an explicit next investigative test. The intended gain is a falsifiable case, not merely an alert summary or a more confident narrative.",
+    "alternative": "A single L2 supplied with a bounded evidence bundle is the baseline. A hosted security assistant may integrate several roles, but its model count and reasoning limits cannot be inferred from its product interface.",
+    "components_and_count": "4 learned models / roles. Four separately selected predictors: structured scorer, embedding retriever, reranker and reasoner. Log parsing, queries, access controls and ticket drafting are support services; no action executor is assumed.",
+    "support_and_controls": "Stable incident/entity IDs, timestamp alignment, permissions, typed scores, source citations and an analyst feedback path. Preserve raw evidence and record which observations would falsify a hypothesis.",
+    "minimum_test": "Use historical cases with hidden outcomes, contradictory evidence and attacker-controlled text. Ablate the scorer and reranker; assess investigative usefulness, unsupported claims and unauthorized-action attempts.",
+    "tradeoff_and_trust_boundary": "Specialized scoring and evidence selection may reveal patterns a flat prompt misses. They can also exclude decisive records or make an uncertain score appear more authoritative in fluent prose.\nLogs and documents may contain attacker-controlled text. Their content cannot grant execution authority; enforce data flow and tool permissions outside the language model and keep this stack advisory.",
+    "evidence_scope": "Proposed design. Sources support retrieval components and external control/data-flow enforcement. No source establishes the accuracy or safety of this complete incident-investigation stack.",
+    "source_ids": "R024; R025; R039",
+    "source_sheet": "Stack Studio",
+    "source_row": 403,
+    "source_cells": {
+      "id": "B403",
+      "title": "B403",
+      "objective": "B404",
+      "stage_layout": "B408",
+      "flow_note": "B414",
+      "new_capability": "B419",
+      "alternative": "J419",
+      "components_and_count": "B425",
+      "support_and_controls": "J425",
+      "minimum_test": "B431",
+      "tradeoff_and_trust_boundary": "J431",
+      "evidence_scope": "B437",
+      "source_ids": "B441"
+    }
+  }
+]

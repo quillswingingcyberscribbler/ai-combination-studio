@@ -1,0 +1,33 @@
+AI Combination Studio — license allocation
+
+Copyright (c) 2026 Matthias Muhlert
+
+1. Original workbook, documentation, diagrams and reference data
+
+Original content in workbook/, docs/, data/, the root Markdown documentation
+and CITATION.cff is licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0). Authored spreadsheet formulas are included in this
+workbook allocation.
+
+Full terms: LICENSES/CC-BY-4.0.txt
+Canonical text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Suggested attribution:
+Matthias Muhlert, AI Combination Studio, version 2.0.0, with a link to the
+repository and the CC BY 4.0 license. Indicate changes when adapting it.
+
+2. Maintenance software
+
+Scripts, tests, .github/ workflow and template code, and root tooling
+configuration are licensed under the MIT License.
+
+Full terms: LICENSES/MIT.txt
+
+3. Third-party material
+
+Research papers, model weights, third-party software, external services and
+trademarks remain subject to their own rights and terms. References and links
+do not transfer those rights into this project. The above allocation applies
+only to material for which the project author can grant the stated rights.
+
+The complete standard license terms are included in LICENSES/.

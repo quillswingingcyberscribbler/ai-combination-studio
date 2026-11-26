@@ -1,0 +1,23 @@
+old_id,topic,original_title,original_url,originally_used_for,source_sheet,source_table,source_row
+S01,Byte models,"Nature, Efficient large language models at the byte level",https://www.nature.com/articles/s41586-026-09817-5,Byteification and released Bolmo family,Legacy,LegacyReferences,115
+S02,EvaByte,"OpenEvaByte, EvaByte repository",https://github.com/OpenEvaByte/evabyte,Flat byte model and released checkpoints,Legacy,LegacyReferences,116
+S03,Diffusion language models,"Inception, Mercury",https://www.inceptionlabs.ai/,Commercial diffusion language model example,Legacy,LegacyReferences,117
+S04,Vision encoders,"Meta AI, DINOv3",https://ai.meta.com/dinov3/,Self-supervised vision backbones,Legacy,LegacyReferences,118
+S05,Visual segmentation,"Meta AI, SAM 3",https://ai.meta.com/sam3/,"Detection, segmentation and tracking",Legacy,LegacyReferences,119
+S06,Image generation,"Black Forest Labs, FLUX.2",https://bfl.ai/models/flux-2,Latent flow-matching image model,Legacy,LegacyReferences,120
+S07,Video generation,"Wan-Video, Wan2.2 repository",https://github.com/Wan-Video/Wan2.2,Open video diffusion model suite,Legacy,LegacyReferences,121
+S08,Interactive world models,"Google DeepMind, Genie 3",https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/,Interactive generated environments,Legacy,LegacyReferences,122
+S09,Physical AI world models,NVIDIA Cosmos,https://www.nvidia.com/en-us/ai/cosmos/,World simulation and physical AI,Legacy,LegacyReferences,123
+S10,Full-duplex speech,"Moshi, a speech-text foundation model for real-time dialogue",https://arxiv.org/abs/2410.00037,Concurrent speech streams and full-duplex dialogue,Legacy,LegacyReferences,124
+S11,Robot action models,"pi0.5, a Vision-Language-Action Model with Open-World Generalization",https://arxiv.org/abs/2504.16054,Flow-based continuous robot actions,Legacy,LegacyReferences,125
+S12,Retrieval,"BAAI, BGE-M3 model card",https://huggingface.co/BAAI/bge-m3,"Dense, sparse and multi-vector retrieval",Legacy,LegacyReferences,126
+S13,Tabular foundation models,"TabICL, A Tabular In-Context Learning Model",https://arxiv.org/abs/2502.05564,Tabular in-context learning,Legacy,LegacyReferences,127
+S14,Time-series foundation models,"Google Research, TimesFM repository",https://github.com/google-research/timesfm,Pretrained forecasting models,Legacy,LegacyReferences,128
+S15,Protein and molecular models,"Google DeepMind, AlphaFold 3",https://deepmind.google/discover/blog/alphafold-3-predicts-the-structure-and-interactions-of-all-lifes-molecules/,Biomolecular structure prediction,Legacy,LegacyReferences,129
+S16,Weather models,"Google DeepMind, GraphCast",https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/,Graph-based weather forecasting,Legacy,LegacyReferences,130
+S17,3D generation,"Microsoft, TRELLIS repository",https://github.com/microsoft/TRELLIS,Structured-latent 3D asset generation,Legacy,LegacyReferences,131
+S18,Tokenizer-free hybrids,"Aleph Alpha, A Family of LLMs Liberated from Static Vocabularies",https://arxiv.org/abs/2603.12856,HAT byte-to-word architecture,Legacy,LegacyReferences,132
+S19,Dynamic byte patches,"Meta, Byte Latent Transformer repository",https://github.com/facebookresearch/blt,Entropy-patched byte models and weights,Legacy,LegacyReferences,133
+S20,Autoregressive visual generation,"Janus, Decoupling Visual Encoding for Unified Multimodal Understanding and Generation",https://arxiv.org/abs/2410.13848,Unified autoregressive visual generation,Legacy,LegacyReferences,134
+S21,Open robot models,"OpenVLA, An Open-Source Vision-Language-Action Model",https://arxiv.org/abs/2406.09246,Open VLA architecture and checkpoints,Legacy,LegacyReferences,135
+S22,3D reconstruction,"Meta AI, SAM 3D",https://ai.meta.com/sam3d/,"Object, scene and human reconstruction",Legacy,LegacyReferences,136

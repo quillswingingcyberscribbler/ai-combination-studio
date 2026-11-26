@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title description">
+  <title id="title">AI Combination Studio</title>
+  <desc id="description">Two model roles connect through a coupling mechanism to a capability to test. A workbook with 42 ideas, 35 model families and 10 architectures.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#80b9bc"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="640" fill="#112b40"/>
+  <rect x="0" y="0" width="12" height="640" fill="#eab66b"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="64" y="75" fill="#a6c6cf" font-size="15" letter-spacing="2.4">A WORKBOOK FOR CAPABILITY CREATION</text>
+    <text x="60" y="172" fill="#f7f5ef" font-size="65" font-weight="700" letter-spacing="-1.8">AI Combination</text>
+    <text x="60" y="251" fill="#f7f5ef" font-size="65" font-weight="700" letter-spacing="-1.8">Studio</text>
+    <text x="64" y="321" fill="#d0e0e6" font-size="27">What could these model roles</text>
+    <text x="64" y="360" fill="#d0e0e6" font-size="27">create together?</text>
+    <path d="M64 411 H665" stroke="#345268" stroke-width="1"/>
+    <text x="64" y="470" fill="#eab66b" font-size="38" font-weight="700">42</text>
+    <text x="64" y="500" fill="#b8cbd5" font-size="17">ideas</text>
+    <path d="M225 443 V505" stroke="#345268"/>
+    <text x="263" y="470" fill="#eab66b" font-size="38" font-weight="700">35</text>
+    <text x="263" y="500" fill="#b8cbd5" font-size="17">model families</text>
+    <path d="M460 443 V505" stroke="#345268"/>
+    <text x="498" y="470" fill="#eab66b" font-size="38" font-weight="700">10</text>
+    <text x="498" y="500" fill="#b8cbd5" font-size="17">architectures</text>
+    <text x="64" y="589" fill="#8eabba" font-size="17">Matthias Muhlert</text>
+
+    <rect x="749" y="98" width="455" height="436" rx="4" fill="#17364c" stroke="#345268"/>
+    <rect x="782" y="135" width="168" height="100" rx="3" fill="#dfeef1"/>
+    <rect x="1004" y="135" width="168" height="100" rx="3" fill="#e8e3f1"/>
+    <text x="803" y="166" fill="#466879" font-size="13" letter-spacing="1">MODEL ROLE</text>
+    <text x="803" y="214" fill="#206779" font-size="40" font-weight="700">A</text>
+    <text x="1025" y="166" fill="#71658c" font-size="13" letter-spacing="1">MODEL ROLE</text>
+    <text x="1025" y="214" fill="#6b568e" font-size="40" font-weight="700">B</text>
+    <path d="M866 235 V267 L945 300" fill="none" stroke="#80b9bc" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M1088 235 V267 L1009 300" fill="none" stroke="#80b9bc" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="858" y="308" width="237" height="59" rx="29.5" fill="#2b646c"/>
+    <text x="976.5" y="346" fill="#ffffff" font-size="22" text-anchor="middle">Coupling mechanism</text>
+    <path d="M977 367 V411" fill="none" stroke="#80b9bc" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="782" y="424" width="390" height="72" rx="3" fill="#eab66b"/>
+    <text x="977" y="469" fill="#18364a" font-size="26" font-weight="700" text-anchor="middle">A capability to test</text>
+    <text x="977" y="589" fill="#a6c6cf" font-size="18" text-anchor="middle">Potential · Feasibility · Evidence</text>
+  </g>
+</svg>

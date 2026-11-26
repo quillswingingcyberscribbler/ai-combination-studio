@@ -1,0 +1,11 @@
+id,title,family_a,family_b,mechanism,phase,domain,new_capability,a_alone,b_alone,coupling,required_access,extra_components,evidence,evidence_scope,source_ids,potential,feasibility,direction,design_direction,alternative,minimum_experiment,success_criterion,trust_boundary,main_caveat,action_boundary,card_row,selection_label,source_sheet,source_table,source_row
+U01,,,,,,,,,,,,,Hypothesis,User idea. Add the evidence and the unproven step.,,,,,Research,,,,,,Conditional,2028,U01  Add your own idea,Pattern Data,Patterns,49
+U02,,,,,,,,,,,,,Hypothesis,User idea. Add the evidence and the unproven step.,,,,,Research,,,,,,Conditional,2076,U02  Add your own idea,Pattern Data,Patterns,50
+U03,,,,,,,,,,,,,Hypothesis,User idea. Add the evidence and the unproven step.,,,,,Research,,,,,,Conditional,2124,U03  Add your own idea,Pattern Data,Patterns,51
+U04,,,,,,,,,,,,,Hypothesis,User idea. Add the evidence and the unproven step.,,,,,Research,,,,,,Conditional,2172,U04  Add your own idea,Pattern Data,Patterns,52
+U05,,,,,,,,,,,,,Hypothesis,User idea. Add the evidence and the unproven step.,,,,,Research,,,,,,Conditional,2220,U05  Add your own idea,Pattern Data,Patterns,53
+U06,,,,,,,,,,,,,Hypothesis,User idea. Add the evidence and the unproven step.,,,,,Research,,,,,,Conditional,2268,U06  Add your own idea,Pattern Data,Patterns,54
+U07,,,,,,,,,,,,,Hypothesis,User idea. Add the evidence and the unproven step.,,,,,Research,,,,,,Conditional,2316,U07  Add your own idea,Pattern Data,Patterns,55
+U08,,,,,,,,,,,,,Hypothesis,User idea. Add the evidence and the unproven step.,,,,,Research,,,,,,Conditional,2364,U08  Add your own idea,Pattern Data,Patterns,56
+U09,,,,,,,,,,,,,Hypothesis,User idea. Add the evidence and the unproven step.,,,,,Research,,,,,,Conditional,2412,U09  Add your own idea,Pattern Data,Patterns,57
+U10,,,,,,,,,,,,,Hypothesis,User idea. Add the evidence and the unproven step.,,,,,Research,,,,,,Conditional,2460,U10  Add your own idea,Pattern Data,Patterns,58

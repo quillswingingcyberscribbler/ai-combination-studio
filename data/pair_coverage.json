@@ -1,0 +1,5749 @@
+[
+  {
+    "family_a": "L1",
+    "family_b": "L1",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N16"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "L2",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E13"
+    ],
+    "demonstrated_count": 0,
+    "extension_count": 1,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "L3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "L4",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E14"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "L5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "L6",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "L7",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N07"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "R1",
+    "documented_idea_count": 2,
+    "pattern_ids": [
+      "E01",
+      "E18"
+    ],
+    "demonstrated_count": 2,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "R2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "R3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "R4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "T1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "T2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "T3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "V1",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N02"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "G1",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E05"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "A1",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E08"
+    ],
+    "demonstrated_count": 0,
+    "extension_count": 1,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "P3",
+    "documented_idea_count": 2,
+    "pattern_ids": [
+      "N12",
+      "N17"
+    ],
+    "demonstrated_count": 2,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L1",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "L2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "L3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "L4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "L5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "L6",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "L7",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N08"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "R1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "R2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "R3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "R4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "T1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "T2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "T3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "V1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L2",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "L3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "L4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "L5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "L6",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "L7",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "R1",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E15"
+    ],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 1
+  },
+  {
+    "family_a": "L3",
+    "family_b": "R2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "R3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "R4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "T1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "T2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "T3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "V1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L3",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "L4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "L5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "L6",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "L7",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "R1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "R2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "R3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "R4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "T1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "T2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "T3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "V1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L4",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "L5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "L6",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N21"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "L7",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "R1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "R2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "R3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "R4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "T1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "T2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "T3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "V1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L5",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "L6",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "L7",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "R1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "R2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "R3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "R4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "T1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "T2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "T3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "V1",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E19"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L6",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "L7",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "R1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "R2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "R3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "R4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "T1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "T2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "T3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "V1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "L7",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "R1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "R2",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E02"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "R3",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E03"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "R4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "T1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "T2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "T3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "V1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "P1",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E17"
+    ],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 1
+  },
+  {
+    "family_a": "R1",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R1",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "R2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "R3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "R4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "T1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "T2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "T3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "V1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "V3",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E07"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R2",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "R3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "R4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "T1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "T2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "T3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "V1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R3",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "R4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "T1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "T2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "T3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "V1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "R4",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "T1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "T2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "T3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "V1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "S1",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N20"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T1",
+    "family_b": "S3",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E11"
+    ],
+    "demonstrated_count": 0,
+    "extension_count": 1,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "T2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "T3",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N18"
+    ],
+    "demonstrated_count": 0,
+    "extension_count": 1,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "V1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T2",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "T3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "V1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "S1",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N11"
+    ],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 1
+  },
+  {
+    "family_a": "T3",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "T3",
+    "family_b": "S3",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E12"
+    ],
+    "demonstrated_count": 0,
+    "extension_count": 1,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "V1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "V5",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N13"
+    ],
+    "demonstrated_count": 0,
+    "extension_count": 1,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "G1",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N06"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "A1",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N15"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "A5",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N14"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V1",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "V2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "G1",
+    "documented_idea_count": 3,
+    "pattern_ids": [
+      "N03",
+      "N10",
+      "E04"
+    ],
+    "demonstrated_count": 2,
+    "extension_count": 1,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V2",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "V3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "G1",
+    "documented_idea_count": 3,
+    "pattern_ids": [
+      "N19",
+      "E06",
+      "E20"
+    ],
+    "demonstrated_count": 2,
+    "extension_count": 1,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "G2",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N22"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "P2",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E16"
+    ],
+    "demonstrated_count": 0,
+    "extension_count": 1,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V3",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "V4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V4",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "V5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "V5",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "G1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "G4",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N01"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G1",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "G2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G2",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "G3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "A2",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "E09"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "A4",
+    "documented_idea_count": 2,
+    "pattern_ids": [
+      "N09",
+      "E10"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 1,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G3",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G4",
+    "family_b": "G4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G4",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G4",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G4",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G4",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G4",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G4",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G4",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G4",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G4",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G4",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G4",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G4",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G5",
+    "family_b": "G5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G5",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G5",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G5",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G5",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G5",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G5",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G5",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G5",
+    "family_b": "P3",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N04"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G5",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G5",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "G5",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A1",
+    "family_b": "A1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A1",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A1",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A1",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A1",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A1",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A1",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A1",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A1",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A1",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A1",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A2",
+    "family_b": "A2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A2",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A2",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A2",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A2",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A2",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A2",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A2",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A2",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A2",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A3",
+    "family_b": "A3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A3",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A3",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A3",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A3",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A3",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A3",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A3",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A3",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A4",
+    "family_b": "A4",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A4",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A4",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A4",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A4",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A4",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A4",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A4",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A5",
+    "family_b": "A5",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A5",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A5",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A5",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A5",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A5",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "A5",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P1",
+    "family_b": "P1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P1",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P1",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P1",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P1",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P1",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P2",
+    "family_b": "P2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P2",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P2",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P2",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P2",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P3",
+    "family_b": "P3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P3",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P3",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "P3",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "S1",
+    "family_b": "S1",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "S1",
+    "family_b": "S2",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "S1",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "S2",
+    "family_b": "S2",
+    "documented_idea_count": 1,
+    "pattern_ids": [
+      "N05"
+    ],
+    "demonstrated_count": 1,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "S2",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  },
+  {
+    "family_a": "S3",
+    "family_b": "S3",
+    "documented_idea_count": 0,
+    "pattern_ids": [],
+    "demonstrated_count": 0,
+    "extension_count": 0,
+    "hypothesis_count": 0
+  }
+]

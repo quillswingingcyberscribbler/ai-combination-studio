@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: >-
+  If you use AI Combination Studio, please cite this project and the version
+  or commit you used. Cite the original papers for their research results.
+type: software
+title: AI Combination Studio
+version: 2.0.0
+authors:
+  - family-names: Muhlert
+    given-names: Matthias
+    alias: quillswingingcyberscribbler
+    website: https://github.com/quillswingingcyberscribbler
+abstract: >-
+  A curated Excel resource for exploring how combinations of AI model roles
+  can create capabilities. Includes mechanisms, evidence scope, independent
+  potential and feasibility judgments, architecture examples and proposed tests.
+repository-code: https://github.com/quillswingingcyberscribbler/ai-combination-studio
+keywords:
+  - artificial intelligence
+  - model composition
+  - capability creation
+  - AI architecture
+  - experiment design
+  - Excel
+# The repository URL is the intended publication destination.
+# Add date-released only when a public release actually exists.
+# See LICENSE for the content and tooling allocation.

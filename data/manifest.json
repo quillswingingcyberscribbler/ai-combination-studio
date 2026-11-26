@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "workbook": {
+    "path": "workbook/AI_Combination_Studio.xlsx",
+    "sha256": "885d24705bd04e3d99a0060f597c8ac08c8d08b3603de2019e9b75bfa27684ff",
+    "size_bytes": 386775,
+    "content_version_label": "Discover capabilities. Compare mechanisms. Design experiments.  Version 2 · 25 November 2026"
+  },
+  "exporter": "scripts/export_workbook.py; Python 3.10+ standard library",
+  "sheets": [
+    {
+      "name": "Discover",
+      "state": "visible"
+    },
+    {
+      "name": "Idea Lab",
+      "state": "visible"
+    },
+    {
+      "name": "Pair Map",
+      "state": "visible"
+    },
+    {
+      "name": "Stack Studio",
+      "state": "visible"
+    },
+    {
+      "name": "Workbench",
+      "state": "visible"
+    },
+    {
+      "name": "Model Atlas",
+      "state": "visible"
+    },
+    {
+      "name": "Pattern Data",
+      "state": "visible"
+    },
+    {
+      "name": "Sources",
+      "state": "visible"
+    },
+    {
+      "name": "Legacy",
+      "state": "visible"
+    },
+    {
+      "name": "Read Me",
+      "state": "visible"
+    }
+  ],
+  "counts": {
+    "models": 35,
+    "support_roles": 6,
+    "patterns": 42,
+    "references": 90,
+    "legacy_judgments": 100,
+    "legacy_references": 22,
+    "custom_slots": 10,
+    "stacks": 10,
+    "pair_coverage": 630
+  },
+  "evidence_counts": {
+    "Demonstrated": 29,
+    "Extension": 10,
+    "Hypothesis": 3
+  },
+  "covered_unordered_pairs": 35,
+  "formula_cells": 3857,
+  "formula_cells_without_cached_value_element": 0,
+  "limits": [
+    "Exports use stored cell values and formula caches; they do not run Excel.",
+    "Structural validation does not establish the scientific truth of a claim, the correctness of a citation, or an implemented system's performance.",
+    "Potential, feasibility and evidence remain separate. Pair counts are coverage of this collection."
+  ],
+  "files": {
+    "custom_slots.csv": {
+      "sha256": "6958396a628edc13e1bdc39a7d4d849d13a49a82aca2734227389abcd1b1fab2",
+      "size_bytes": 1971
+    },
+    "custom_slots.json": {
+      "sha256": "5d04dc00121ea158e6d82a62a5ca6ae58512acae54f02fb83151f6d5e174af38",
+      "size_bytes": 8783
+    },
+    "legacy_judgments.csv": {
+      "sha256": "1c64d88c53da48e0a6e9049158a4d8db36d31f5da0a63770761e8f5547153317",
+      "size_bytes": 20952
+    },
+    "legacy_judgments.json": {
+      "sha256": "3120245a1fde26aac094adea859ba170d7c558e3d48fe30107a6dc6343503975",
+      "size_bytes": 51094
+    },
+    "legacy_references.csv": {
+      "sha256": "32cf42931adc42e3fd25d6754176fb07d2e75c37439746d6f088cddd466b74bd",
+      "size_bytes": 3871
+    },
+    "legacy_references.json": {
+      "sha256": "b9edfc7b0aab4aae10cce01acbd738a8d175f41d96a403d077b3287cf7b6ef93",
+      "size_bytes": 7776
+    },
+    "models.csv": {
+      "sha256": "8d87cc571032f49716a0a36a8825d325484d3447e0a7786d76186981882c53d2",
+      "size_bytes": 40077
+    },
+    "models.json": {
+      "sha256": "60defd9a36c92340898e0bb987d371db041d2773411a37268cb89b083cc8cd41",
+      "size_bytes": 53892
+    },
+    "pair_coverage.csv": {
+      "sha256": "770763b4242d8175e28c46624b30d146b6477f1bf370f62fe68e206e7a050efb",
+      "size_bytes": 11185
+    },
+    "pair_coverage.json": {
+      "sha256": "4b77ea314622c6706e0aabab8effc344106b0228b688bce141a8083277ba852d",
+      "size_bytes": 119759
+    },
+    "patterns.csv": {
+      "sha256": "925c6316560a565d14ab0a2b2eab3b7dd8f4936abd5d07b486fbf7930863e445",
+      "size_bytes": 73029
+    },
+    "patterns.json": {
+      "sha256": "88e22d3af76d1ec6aaa9df4d86cdcd4c17100f75bf1cb2690e3c2a2a9b1b7269",
+      "size_bytes": 100369
+    },
+    "references.csv": {
+      "sha256": "b0e15ad0b9755f5ab755ec434bc4aa907f08dabaf45d1ac31304b381af3effe5",
+      "size_bytes": 27127
+    },
+    "references.json": {
+      "sha256": "c0542d2a440eb589eabf0a3c5ec4136aa78f4f72091261a5716a5bcf474d666c",
+      "size_bytes": 50672
+    },
+    "schema.json": {
+      "sha256": "0bb98a2e4a35779ee2b5cf3f0d6eac901382b05c7dc83c02a46719e9a3bbcf48",
+      "size_bytes": 12294
+    },
+    "stacks.csv": {
+      "sha256": "1020c7080c10cb58f4696ebd6ba851f50d9639ec3806762f06217ed48e7267a2",
+      "size_bytes": 27504
+    },
+    "stacks.json": {
+      "sha256": "ee0626cf339ca87038d154d06d198c25905c65675880a7780b7936f0979eb696",
+      "size_bytes": 32787
+    },
+    "support_roles.csv": {
+      "sha256": "008afc3df3fd790a9cd1412cc4a351cad4cc620bb1a23a5842d99424741a274b",
+      "size_bytes": 2813
+    },
+    "support_roles.json": {
+      "sha256": "8f184e80c8b2703fad82cbe26280a9dca3ace98cddf2ce47e9057bbd1ef39fca",
+      "size_bytes": 3817
+    }
+  }
+}

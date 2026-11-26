@@ -1,0 +1,20 @@
+# Local spreadsheet and office temporary files
+~$*.xlsx
+*.tmp
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local generated packages and working copies
+dist/
+build/
+working/
+.DS_Store
+Thumbs.db
+
+# Credentials do not belong in this project
+.env
+.env.*

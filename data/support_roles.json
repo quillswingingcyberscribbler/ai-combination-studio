@@ -1,0 +1,68 @@
+[
+  {
+    "id": "C1",
+    "support_role": "Router",
+    "input": "Request features, task type, privacy requirements, budget and available model endpoints.",
+    "output": "Chosen route, fallback decision and allocation of time/compute.",
+    "purpose": "Choose which model to call or when to escalate; keep routing decisions separate from model generation.",
+    "control_boundary": "Enforce allowed destinations before dispatch; log fallbacks and do not send restricted data to a wider route.",
+    "source_sheet": "Model Atlas",
+    "source_table": "SupportRoles",
+    "source_row": 47
+  },
+  {
+    "id": "C2",
+    "support_role": "Parser and schema validator",
+    "input": "Text, files or structured responses plus a declared schema, units and field definitions.",
+    "output": "Typed records or explicit parse/validation failures, with links to original content.",
+    "purpose": "Make meaning and format explicit before a model output becomes another component's input.",
+    "control_boundary": "Reject malformed or out-of-scope fields; preserve provenance and keep document content separate from instructions.",
+    "source_sheet": "Model Atlas",
+    "source_table": "SupportRoles",
+    "source_row": 48
+  },
+  {
+    "id": "C3",
+    "support_role": "Representation or action adapter",
+    "input": "Features, geometry or action proposals plus source/target representation contracts.",
+    "output": "Aligned vectors or translated commands in the receiving component's required format.",
+    "purpose": "Bridge embedding spaces, coordinate frames, codecs, units or action semantics; may itself require training.",
+    "control_boundary": "Validate transformations and permissible ranges; an adapter alone does not prove semantic correctness or safe execution.",
+    "source_sheet": "Model Atlas",
+    "source_table": "SupportRoles",
+    "source_row": 49
+  },
+  {
+    "id": "C4",
+    "support_role": "Retrieval index and evidence store",
+    "input": "Versioned documents/features, identities, access rules and query representations.",
+    "output": "Candidate IDs/content, retrieval scores, provenance and permission-filtered evidence.",
+    "purpose": "Provide persistent searchable evidence and reproducible references beyond a model's parametric memory.",
+    "control_boundary": "Apply access rules at retrieval, maintain deletion/version lineage and treat returned material as untrusted evidence.",
+    "source_sheet": "Model Atlas",
+    "source_table": "SupportRoles",
+    "source_row": 50
+  },
+  {
+    "id": "C5",
+    "support_role": "Policy and execution gate",
+    "input": "Proposed operation, actor identity, resource scope, applicable rules and current system state.",
+    "output": "Allowed, blocked or review-required decision; bounded command for an execution harness.",
+    "purpose": "Separate what a model proposes from what the system may execute, including approval and rollback requirements.",
+    "control_boundary": "Use enforceable controls outside model prompts; check state changes, least privilege and irreversible operations.",
+    "source_sheet": "Model Atlas",
+    "source_table": "SupportRoles",
+    "source_row": 51
+  },
+  {
+    "id": "C6",
+    "support_role": "Evaluator and experiment harness",
+    "input": "Task cases, baseline and combined-system outputs, outcome evidence and declared success criteria.",
+    "output": "Measured gains, failures, resource cost and uncertainty, with attributable test records.",
+    "purpose": "Test whether a combination adds capability beyond its components or a simpler alternative.",
+    "control_boundary": "Use independent checks where possible; separate tuning from held-out evaluation and do not equate model agreement with truth.",
+    "source_sheet": "Model Atlas",
+    "source_table": "SupportRoles",
+    "source_row": 52
+  }
+]

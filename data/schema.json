@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "source_of_truth": "workbook/AI_Combination_Studio.xlsx",
+  "field_naming": "Original native-table headers normalized to lowercase snake_case; original headers and column letters are retained below.",
+  "cell_provenance": "For a native-table record, combine a field's column with source_row on source_sheet. Example: patterns.new_capability uses column H, so N01 source_row 7 is 'Pattern Data'!H7.",
+  "value_rules": {
+    "blank": null,
+    "zero": 0,
+    "formulas": "Saved cached values only; formulas are not recalculated.",
+    "source_ids": "Semicolon-separated reference IDs as recorded in the workbook.",
+    "csv_nested_values": "Lists and objects are JSON-encoded inside CSV fields."
+  },
+  "excluded": "Workbench contains user assessments rather than reference records and is not exported. The XLSX itself still contains that sheet.",
+  "datasets": {
+    "models": {
+      "source_sheet": "Model Atlas",
+      "source_table": "Models",
+      "source_range": "A6:Q41",
+      "columns": {
+        "id": {
+          "header": "ID",
+          "column": "A"
+        },
+        "family": {
+          "header": "Family",
+          "column": "B"
+        },
+        "group": {
+          "header": "Group",
+          "column": "C"
+        },
+        "inputs": {
+          "header": "Inputs",
+          "column": "D"
+        },
+        "outputs": {
+          "header": "Outputs",
+          "column": "E"
+        },
+        "role": {
+          "header": "Role",
+          "column": "F"
+        },
+        "internals": {
+          "header": "Internals",
+          "column": "G"
+        },
+        "interface_bridge": {
+          "header": "Interface / bridge",
+          "column": "H"
+        },
+        "access": {
+          "header": "Access",
+          "column": "I"
+        },
+        "maturity": {
+          "header": "Maturity",
+          "column": "J"
+        },
+        "examples": {
+          "header": "Examples",
+          "column": "K"
+        },
+        "combine_to_create": {
+          "header": "Combine to create",
+          "column": "L"
+        },
+        "tool_readiness": {
+          "header": "Tool readiness",
+          "column": "M"
+        },
+        "license_scope": {
+          "header": "License scope",
+          "column": "N"
+        },
+        "source_ids": {
+          "header": "Source IDs",
+          "column": "O"
+        },
+        "caveat": {
+          "header": "Caveat",
+          "column": "P"
+        },
+        "selection_label": {
+          "header": "Selection label",
+          "column": "Q"
+        }
+      }
+    },
+    "support_roles": {
+      "source_sheet": "Model Atlas",
+      "source_table": "SupportRoles",
+      "source_range": "A46:F52",
+      "columns": {
+        "id": {
+          "header": "ID",
+          "column": "A"
+        },
+        "support_role": {
+          "header": "Support role",
+          "column": "B"
+        },
+        "input": {
+          "header": "Input",
+          "column": "C"
+        },
+        "output": {
+          "header": "Output",
+          "column": "D"
+        },
+        "purpose": {
+          "header": "Purpose",
+          "column": "E"
+        },
+        "control_boundary": {
+          "header": "Control boundary",
+          "column": "F"
+        }
+      }
+    },
+    "patterns": {
+      "source_sheet": "Pattern Data",
+      "source_table": "Patterns",
+      "source_range": "A6:AB58",
+      "columns": {
+        "id": {
+          "header": "ID",
+          "column": "A"
+        },
+        "title": {
+          "header": "Title",
+          "column": "B"
+        },
+        "family_a": {
+          "header": "Family A",
+          "column": "C"
+        },
+        "family_b": {
+          "header": "Family B",
+          "column": "D"
+        },
+        "mechanism": {
+          "header": "Mechanism",
+          "column": "E"
+        },
+        "phase": {
+          "header": "Phase",
+          "column": "F"
+        },
+        "domain": {
+          "header": "Domain",
+          "column": "G"
+        },
+        "new_capability": {
+          "header": "New capability",
+          "column": "H"
+        },
+        "a_alone": {
+          "header": "A alone",
+          "column": "I"
+        },
+        "b_alone": {
+          "header": "B alone",
+          "column": "J"
+        },
+        "coupling": {
+          "header": "Coupling",
+          "column": "K"
+        },
+        "required_access": {
+          "header": "Required access",
+          "column": "L"
+        },
+        "extra_components": {
+          "header": "Extra components",
+          "column": "M"
+        },
+        "evidence": {
+          "header": "Evidence",
+          "column": "N"
+        },
+        "evidence_scope": {
+          "header": "Evidence scope",
+          "column": "O"
+        },
+        "source_ids": {
+          "header": "Source IDs",
+          "column": "P"
+        },
+        "potential": {
+          "header": "Potential",
+          "column": "Q"
+        },
+        "feasibility": {
+          "header": "Feasibility",
+          "column": "R"
+        },
+        "direction": {
+          "header": "Direction",
+          "column": "S"
+        },
+        "design_direction": {
+          "header": "Design direction",
+          "column": "T"
+        },
+        "alternative": {
+          "header": "Alternative",
+          "column": "U"
+        },
+        "minimum_experiment": {
+          "header": "Minimum experiment",
+          "column": "V"
+        },
+        "success_criterion": {
+          "header": "Success criterion",
+          "column": "W"
+        },
+        "trust_boundary": {
+          "header": "Trust boundary",
+          "column": "X"
+        },
+        "main_caveat": {
+          "header": "Main caveat",
+          "column": "Y"
+        },
+        "action_boundary": {
+          "header": "Action boundary",
+          "column": "Z"
+        },
+        "card_row": {
+          "header": "Card row",
+          "column": "AA"
+        },
+        "selection_label": {
+          "header": "Selection label",
+          "column": "AB"
+        }
+      },
+      "selection": "Rows with a nonblank title. Reserved rows are in custom_slots."
+    },
+    "references": {
+      "source_sheet": "Sources",
+      "source_table": "References",
+      "source_range": "A6:G96",
+      "columns": {
+        "reference": {
+          "header": "Reference",
+          "column": "A"
+        },
+        "title": {
+          "header": "Title",
+          "column": "B"
+        },
+        "year_reference_year": {
+          "header": "Year / reference year",
+          "column": "C"
+        },
+        "what_it_supports": {
+          "header": "What it supports",
+          "column": "D"
+        },
+        "primary_source_url": {
+          "header": "Primary source URL",
+          "column": "E"
+        },
+        "earlier_ids": {
+          "header": "Earlier IDs",
+          "column": "F"
+        },
+        "reviewed": {
+          "header": "Reviewed",
+          "column": "G"
+        }
+      },
+      "reviewed_conversion": "reviewed is a timezone-unspecified ISO 8601 datetime; reviewed_excel_serial preserves the original value."
+    },
+    "legacy_judgments": {
+      "source_sheet": "Legacy",
+      "source_table": "LegacyJudgments",
+      "source_range": "A6:I106",
+      "columns": {
+        "original_pair": {
+          "header": "Original pair",
+          "column": "A"
+        },
+        "old_fit": {
+          "header": "Old fit",
+          "column": "B"
+        },
+        "original_pattern": {
+          "header": "Original pattern",
+          "column": "C"
+        },
+        "original_rationale": {
+          "header": "Original rationale",
+          "column": "D"
+        },
+        "original_caveat": {
+          "header": "Original caveat",
+          "column": "E"
+        },
+        "original_use": {
+          "header": "Original use",
+          "column": "F"
+        },
+        "original_coverage": {
+          "header": "Original coverage",
+          "column": "G"
+        },
+        "current_idea_ids": {
+          "header": "Current idea IDs",
+          "column": "H"
+        },
+        "old_matrix_cell": {
+          "header": "Old matrix cell",
+          "column": "I"
+        }
+      }
+    },
+    "legacy_references": {
+      "source_sheet": "Legacy",
+      "source_table": "LegacyReferences",
+      "source_range": "A114:E136",
+      "columns": {
+        "old_id": {
+          "header": "Old ID",
+          "column": "A"
+        },
+        "topic": {
+          "header": "Topic",
+          "column": "B"
+        },
+        "original_title": {
+          "header": "Original title",
+          "column": "C"
+        },
+        "original_url": {
+          "header": "Original URL",
+          "column": "D"
+        },
+        "originally_used_for": {
+          "header": "Originally used for",
+          "column": "E"
+        }
+      }
+    },
+    "custom_slots": {
+      "source_sheet": "Pattern Data",
+      "source_table": "Patterns",
+      "source_range": "A6:AB58",
+      "columns": {
+        "id": {
+          "header": "ID",
+          "column": "A"
+        },
+        "title": {
+          "header": "Title",
+          "column": "B"
+        },
+        "family_a": {
+          "header": "Family A",
+          "column": "C"
+        },
+        "family_b": {
+          "header": "Family B",
+          "column": "D"
+        },
+        "mechanism": {
+          "header": "Mechanism",
+          "column": "E"
+        },
+        "phase": {
+          "header": "Phase",
+          "column": "F"
+        },
+        "domain": {
+          "header": "Domain",
+          "column": "G"
+        },
+        "new_capability": {
+          "header": "New capability",
+          "column": "H"
+        },
+        "a_alone": {
+          "header": "A alone",
+          "column": "I"
+        },
+        "b_alone": {
+          "header": "B alone",
+          "column": "J"
+        },
+        "coupling": {
+          "header": "Coupling",
+          "column": "K"
+        },
+        "required_access": {
+          "header": "Required access",
+          "column": "L"
+        },
+        "extra_components": {
+          "header": "Extra components",
+          "column": "M"
+        },
+        "evidence": {
+          "header": "Evidence",
+          "column": "N"
+        },
+        "evidence_scope": {
+          "header": "Evidence scope",
+          "column": "O"
+        },
+        "source_ids": {
+          "header": "Source IDs",
+          "column": "P"
+        },
+        "potential": {
+          "header": "Potential",
+          "column": "Q"
+        },
+        "feasibility": {
+          "header": "Feasibility",
+          "column": "R"
+        },
+        "direction": {
+          "header": "Direction",
+          "column": "S"
+        },
+        "design_direction": {
+          "header": "Design direction",
+          "column": "T"
+        },
+        "alternative": {
+          "header": "Alternative",
+          "column": "U"
+        },
+        "minimum_experiment": {
+          "header": "Minimum experiment",
+          "column": "V"
+        },
+        "success_criterion": {
+          "header": "Success criterion",
+          "column": "W"
+        },
+        "trust_boundary": {
+          "header": "Trust boundary",
+          "column": "X"
+        },
+        "main_caveat": {
+          "header": "Main caveat",
+          "column": "Y"
+        },
+        "action_boundary": {
+          "header": "Action boundary",
+          "column": "Z"
+        },
+        "card_row": {
+          "header": "Card row",
+          "column": "AA"
+        },
+        "selection_label": {
+          "header": "Selection label",
+          "column": "AB"
+        }
+      },
+      "selection": "Rows whose title is blank; these are not documented ideas."
+    },
+    "stacks": {
+      "source_sheet": "Stack Studio",
+      "provenance": "Each record includes source_cells. Stages retain their own source_cell."
+    },
+    "pair_coverage": {
+      "derived_from": [
+        "models",
+        "patterns"
+      ],
+      "meaning": "One row per unordered family pair including the diagonal. Counts are documented ideas, not compatibility, quality or market coverage.",
+      "source_provenance": "pattern_ids resolve to patterns.json; its source_row and the field columns identify exact workbook cells."
+    }
+  }
+}

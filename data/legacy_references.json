@@ -1,0 +1,222 @@
+[
+  {
+    "old_id": "S01",
+    "topic": "Byte models",
+    "original_title": "Nature, Efficient large language models at the byte level",
+    "original_url": "https://www.nature.com/articles/s41586-026-09817-5",
+    "originally_used_for": "Byteification and released Bolmo family",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 115
+  },
+  {
+    "old_id": "S02",
+    "topic": "EvaByte",
+    "original_title": "OpenEvaByte, EvaByte repository",
+    "original_url": "https://github.com/OpenEvaByte/evabyte",
+    "originally_used_for": "Flat byte model and released checkpoints",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 116
+  },
+  {
+    "old_id": "S03",
+    "topic": "Diffusion language models",
+    "original_title": "Inception, Mercury",
+    "original_url": "https://www.inceptionlabs.ai/",
+    "originally_used_for": "Commercial diffusion language model example",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 117
+  },
+  {
+    "old_id": "S04",
+    "topic": "Vision encoders",
+    "original_title": "Meta AI, DINOv3",
+    "original_url": "https://ai.meta.com/dinov3/",
+    "originally_used_for": "Self-supervised vision backbones",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 118
+  },
+  {
+    "old_id": "S05",
+    "topic": "Visual segmentation",
+    "original_title": "Meta AI, SAM 3",
+    "original_url": "https://ai.meta.com/sam3/",
+    "originally_used_for": "Detection, segmentation and tracking",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 119
+  },
+  {
+    "old_id": "S06",
+    "topic": "Image generation",
+    "original_title": "Black Forest Labs, FLUX.2",
+    "original_url": "https://bfl.ai/models/flux-2",
+    "originally_used_for": "Latent flow-matching image model",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 120
+  },
+  {
+    "old_id": "S07",
+    "topic": "Video generation",
+    "original_title": "Wan-Video, Wan2.2 repository",
+    "original_url": "https://github.com/Wan-Video/Wan2.2",
+    "originally_used_for": "Open video diffusion model suite",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 121
+  },
+  {
+    "old_id": "S08",
+    "topic": "Interactive world models",
+    "original_title": "Google DeepMind, Genie 3",
+    "original_url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+    "originally_used_for": "Interactive generated environments",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 122
+  },
+  {
+    "old_id": "S09",
+    "topic": "Physical AI world models",
+    "original_title": "NVIDIA Cosmos",
+    "original_url": "https://www.nvidia.com/en-us/ai/cosmos/",
+    "originally_used_for": "World simulation and physical AI",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 123
+  },
+  {
+    "old_id": "S10",
+    "topic": "Full-duplex speech",
+    "original_title": "Moshi, a speech-text foundation model for real-time dialogue",
+    "original_url": "https://arxiv.org/abs/2410.00037",
+    "originally_used_for": "Concurrent speech streams and full-duplex dialogue",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 124
+  },
+  {
+    "old_id": "S11",
+    "topic": "Robot action models",
+    "original_title": "pi0.5, a Vision-Language-Action Model with Open-World Generalization",
+    "original_url": "https://arxiv.org/abs/2504.16054",
+    "originally_used_for": "Flow-based continuous robot actions",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 125
+  },
+  {
+    "old_id": "S12",
+    "topic": "Retrieval",
+    "original_title": "BAAI, BGE-M3 model card",
+    "original_url": "https://huggingface.co/BAAI/bge-m3",
+    "originally_used_for": "Dense, sparse and multi-vector retrieval",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 126
+  },
+  {
+    "old_id": "S13",
+    "topic": "Tabular foundation models",
+    "original_title": "TabICL, A Tabular In-Context Learning Model",
+    "original_url": "https://arxiv.org/abs/2502.05564",
+    "originally_used_for": "Tabular in-context learning",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 127
+  },
+  {
+    "old_id": "S14",
+    "topic": "Time-series foundation models",
+    "original_title": "Google Research, TimesFM repository",
+    "original_url": "https://github.com/google-research/timesfm",
+    "originally_used_for": "Pretrained forecasting models",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 128
+  },
+  {
+    "old_id": "S15",
+    "topic": "Protein and molecular models",
+    "original_title": "Google DeepMind, AlphaFold 3",
+    "original_url": "https://deepmind.google/discover/blog/alphafold-3-predicts-the-structure-and-interactions-of-all-lifes-molecules/",
+    "originally_used_for": "Biomolecular structure prediction",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 129
+  },
+  {
+    "old_id": "S16",
+    "topic": "Weather models",
+    "original_title": "Google DeepMind, GraphCast",
+    "original_url": "https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/",
+    "originally_used_for": "Graph-based weather forecasting",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 130
+  },
+  {
+    "old_id": "S17",
+    "topic": "3D generation",
+    "original_title": "Microsoft, TRELLIS repository",
+    "original_url": "https://github.com/microsoft/TRELLIS",
+    "originally_used_for": "Structured-latent 3D asset generation",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 131
+  },
+  {
+    "old_id": "S18",
+    "topic": "Tokenizer-free hybrids",
+    "original_title": "Aleph Alpha, A Family of LLMs Liberated from Static Vocabularies",
+    "original_url": "https://arxiv.org/abs/2603.12856",
+    "originally_used_for": "HAT byte-to-word architecture",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 132
+  },
+  {
+    "old_id": "S19",
+    "topic": "Dynamic byte patches",
+    "original_title": "Meta, Byte Latent Transformer repository",
+    "original_url": "https://github.com/facebookresearch/blt",
+    "originally_used_for": "Entropy-patched byte models and weights",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 133
+  },
+  {
+    "old_id": "S20",
+    "topic": "Autoregressive visual generation",
+    "original_title": "Janus, Decoupling Visual Encoding for Unified Multimodal Understanding and Generation",
+    "original_url": "https://arxiv.org/abs/2410.13848",
+    "originally_used_for": "Unified autoregressive visual generation",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 134
+  },
+  {
+    "old_id": "S21",
+    "topic": "Open robot models",
+    "original_title": "OpenVLA, An Open-Source Vision-Language-Action Model",
+    "original_url": "https://arxiv.org/abs/2406.09246",
+    "originally_used_for": "Open VLA architecture and checkpoints",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 135
+  },
+  {
+    "old_id": "S22",
+    "topic": "3D reconstruction",
+    "original_title": "Meta AI, SAM 3D",
+    "original_url": "https://ai.meta.com/sam3d/",
+    "originally_used_for": "Object, scene and human reconstruction",
+    "source_sheet": "Legacy",
+    "source_table": "LegacyReferences",
+    "source_row": 136
+  }
+]
