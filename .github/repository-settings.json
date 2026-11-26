@@ -1,0 +1,37 @@
+{
+  "status": "Suggested metadata for an unpublished package; not applied automatically",
+  "owner": "quillswingingcyberscribbler",
+  "name": "ai-combination-studio",
+  "proposed_visibility": "public",
+  "description": "Explore how combining AI model roles can create new capabilities. An Excel studio with mechanisms, evidence, hypotheses and testable design ideas.",
+  "topics": [
+    "artificial-intelligence",
+    "machine-learning",
+    "ai-architecture",
+    "model-composition",
+    "hybrid-ai",
+    "research-tools",
+    "excel",
+    "decision-support"
+  ],
+  "default_branch": "main",
+  "social_preview_image": "docs/images/social-preview.png",
+  "prepared_version": "2.0.0",
+  "content_review_date": "2026-11-25",
+  "package_prepared_date": "2026-11-26",
+  "suggested_features": {
+    "issues": true,
+    "wiki": false
+  },
+  "license_status": "Accepted by the author",
+  "license_approval_date": "2026-11-26",
+  "licenses": {
+    "original_workbook_content_documentation_diagrams_and_data": "CC-BY-4.0",
+    "scripts_tests_workflow_and_template_code_and_root_tooling_configuration": "MIT",
+    "third_party_material": "Retains its own rights and terms"
+  },
+  "before_publication": [
+    "Owner verifies that the retained Microsoft sensitivity label permits public sharing"
+  ],
+  "publishing_guide": "docs/PUBLISHING.md"
+}
