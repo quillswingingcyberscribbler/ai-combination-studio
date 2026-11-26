@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.0 — Unreleased
+## 2.0.0 — 2026-11-26
 
 Prepared on **26 November 2026** from the workbook's **Version 2**, whose content review is dated **25 November 2026**. The repository version follows that workbook designation; this changelog does not imply an earlier public GitHub release.
 
